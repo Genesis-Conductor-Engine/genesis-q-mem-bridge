@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Shared memory artifacts
+/dev/shm/
+
+# Build artifacts
+libgroundtruth.so
+*.o
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
